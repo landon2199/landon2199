@@ -73,6 +73,6 @@ More: [COVID-19 in Texas, 2020–2023](https://github.com/landon2199/texas-covid
 ## Now
 
 - M.S. research: part of a funded project led by my advisor, Dr. Leila Character, using drone hyperspectral imaging and machine learning to study tropical forest vegetation. Details stay private until published.
-- Graduate Research Assistant in the Department of Geography from January 2027. In fall 2026 I taught four GIS lab sections, about 80 students.
+- In fall 2026 I taught four GIS lab sections, about 80 students.
 - ASPRS Fairness Fund Award, December 2026
 - Earned in October 2026: FAA Part 107 Remote Pilot Certificate and Esri's Spatial Data Science MOOC certificate
