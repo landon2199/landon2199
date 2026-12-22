@@ -6,12 +6,13 @@ M.S. Geography, Texas A&amp;M University · FAA Part 107 remote pilot · Bryan�
   <a href="https://landon2199.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-landon2199.github.io-500000?style=for-the-badge"></a>
   <a href="https://www.linkedin.com/in/landonmelesky/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-landonmelesky-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="https://orcid.org/0009-0001-8854-1789"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-0009--0001--8854--1789-A6CE39?style=for-the-badge&logo=orcid&logoColor=white"></a>
-  <a href="mailto:landon2199@tamu.edu"><img alt="Email" src="https://img.shields.io/badge/Email-landon2199%40tamu.edu-555555?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="mailto:landon2199@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-landon2199%40gmail.com-555555?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://www.upwork.com/freelancers/landonmelesky"><img alt="Upwork" src="https://img.shields.io/badge/Upwork-CAD%20and%203D%20design-14A800?style=for-the-badge&logo=upwork&logoColor=white"></a>
 </p>
 
-I turn drone, aerial and satellite imagery into maps people can act on, and I show how far each answer can be trusted. Every project below runs from public data, reports its accuracy or uncertainty, and states its limits.
+I'm a master's student in geography at Texas A&M, working in GIS and remote sensing. Every project below runs from public data, reports its accuracy or uncertainty, and states its limits.
 
-I'm looking for GIS and remote sensing internships and research roles.
+I'm looking for GIS and remote sensing internships for summer or fall 2027.
 
 ## Featured projects
 
@@ -72,5 +73,6 @@ More: [COVID-19 in Texas, 2020–2023](https://github.com/landon2199/texas-covid
 ## Now
 
 - M.S. research: part of a funded project led by my advisor, Dr. Leila Character, using drone hyperspectral imaging and machine learning to study tropical forest vegetation. Details stay private until published.
-- Graduate Teaching Assistant: four GIS lab sections, 80 students (Geodatabases, plus a Principles of GIS lab)
+- Graduate Research Assistant in the Department of Geography from January 2027. In fall 2026 I taught four GIS lab sections, about 80 students.
+- ASPRS Fairness Fund Award, December 2026
 - Earned in October 2026: FAA Part 107 Remote Pilot Certificate and Esri's Spatial Data Science MOOC certificate
